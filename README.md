@@ -6,6 +6,8 @@ Eine App für Streamer, die alles an einem Ort bündelt: Alerts, Songrequests, C
 
 [Website](https://vexi.world/streamertools) | [Twitch](https://twitch.tv/highimvexi) | [Discord](https://discord.gg/mJzNJgdbc2)
 
+[![VirusTotal Scan v1.0.0: 0 von 61 Treffern](https://img.shields.io/badge/VirusTotal_Scan_v1.0.0-0_%2F_61-2ea44f?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/58315c1deec87e2a3fecd59963f7c86e2c70f4f88b9dd14fe118244634061ee5)
+
 ## Funktionen
 
 **Twitch**
@@ -79,6 +81,8 @@ Gern auf meinem [Discord-Server](https://discord.gg/mJzNJgdbc2).
 An app for streamers that brings everything together in one place: alerts, song requests, channel point rewards, Discord and quite a bit more.
 
 [Website](https://vexi.world/streamertools) | [Twitch](https://twitch.tv/highimvexi) | [Discord](https://discord.gg/mJzNJgdbc2)
+
+[![VirusTotal scan v1.0.0: 0 of 61 detections](https://img.shields.io/badge/VirusTotal_Scan_v1.0.0-0_%2F_61-2ea44f?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/58315c1deec87e2a3fecd59963f7c86e2c70f4f88b9dd14fe118244634061ee5)
 
 ## Features
 
