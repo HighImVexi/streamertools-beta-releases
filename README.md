@@ -6,23 +6,26 @@ Eine App für Streamer, die alles an einem Ort bündelt: Alerts, Songrequests, C
 
 [Website](https://vexi.world/streamertools) | [Twitch](https://twitch.tv/highimvexi) | [Discord](https://discord.gg/mJzNJgdbc2)
 
-[![VirusTotal Scan v1.0.0: 0 von 61 Treffern](https://img.shields.io/badge/VirusTotal_Scan_v1.0.0-0_%2F_61-2ea44f?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/58315c1deec87e2a3fecd59963f7c86e2c70f4f88b9dd14fe118244634061ee5)
+[![VirusTotal Scan v1.1.0: 0 von 64 Treffern](https://img.shields.io/badge/VirusTotal_Scan_v1.1.0-0_%2F_64-2ea44f?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/d0a977dc86d9221b594ebd08ca06dc77900bdd7ea53abf43f161e68b50805e75)
 
 ## Funktionen
 
 **Twitch**
 - Alerts für Follows, Subs, Bits, Raids, Hype Trains, Watch Streaks, Mod Anniversary und mehr
 - Alle Kanalpunkte-Belohnungen an einem Ort verwalten. Mit Reward Flows schalten sie sich je nach OBS-Szene oder Spielkategorie an oder aus
-- Kanalpunkte-Module: Vote Kick, Lootchests und Collectibles
+- Kanalpunkte-Module: Vote Kick, Lootchests, Collectibles und Daily Check-in, mit dem deine Viewer Streaks sammeln und Level aufsteigen
 - Clip Queue: Deine Viewer reichen Clips von Twitch, YouTube, TikTok und Instagram ein, ihr schaut sie gemeinsam im Stream
+- Stream Schedule: Deinen Twitch-Streamplan direkt in der App bearbeiten und als Post oder Events in deinen Discord bringen
+- Ad Manager: Twitch-Werbung per Klick starten und sehen, wie lange keine Pre-Roll-Werbung läuft, mit Overlay und Countdown für deine Viewer
+- Umfragen und Vorhersagen erstellen und steuern, im Dashboard oder direkt in OBS
 - Chat Commands, Timer, Giveaways und Play with Viewers
-- Subathon-Timer mit Goals
+- Subathon-Timer mit Goals und Animationen, wenn Zeit dazukommt
 - Dashboard mit frei anordenbaren Kacheln und eigenem Activity Feed für alle Events
 
 **OBS**
 - Alle Overlays als Browserquelle, per 1-Klick in OBS angelegt
 - Eigene Docks für OBS
-- Mein Chat Overlay mit 3rd-Party-Emotes und 7TV-Namepaints, direkt in der App konfigurierbar, mit allen Funktionen wie in der [Webversion](https://vexi.world/chat-overlay-builder/)
+- Mein Chat Overlay mit 3rd-Party-Emotes, 7TV-Namepaints und Themes für jede Jahreszeit, direkt in der App konfigurierbar, mit allen Funktionen wie in der [Webversion](https://vexi.world/chat-overlay-builder/)
 
 **Musik**
 - Songrequests über Spotify oder YouTube Music, per Command oder Kanalpunkte
@@ -31,7 +34,7 @@ Eine App für Streamer, die alles an einem Ort bündelt: Alerts, Songrequests, C
 
 **Discord**
 - Twitch-Chat im Discord-Kanal: Deine Viewer können direkt aus Discord am Stream teilhaben, Sync in beide Richtungen möglich
-- Discord-Announcement, wenn der Stream live geht und neue Clips erstellt werden
+- Discord-Announcement, wenn der Stream live geht und neue Clips erstellt werden. Nach dem Stream zeigt der Post auf Wunsch den nächsten Stream, der geplant ist
 - Stream Alerts, wenn neue Mitglieder deinem Discord-Server beitreten
 - Giveaways im Discord: Wer auf die Giveaway-Nachricht reagiert, bekommt ein Extra-Ticket
 
@@ -82,23 +85,26 @@ An app for streamers that brings everything together in one place: alerts, song 
 
 [Website](https://vexi.world/streamertools) | [Twitch](https://twitch.tv/highimvexi) | [Discord](https://discord.gg/mJzNJgdbc2)
 
-[![VirusTotal scan v1.0.0: 0 of 61 detections](https://img.shields.io/badge/VirusTotal_Scan_v1.0.0-0_%2F_61-2ea44f?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/58315c1deec87e2a3fecd59963f7c86e2c70f4f88b9dd14fe118244634061ee5)
+[![VirusTotal scan v1.1.0: 0 of 64 detections](https://img.shields.io/badge/VirusTotal_Scan_v1.1.0-0_%2F_64-2ea44f?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/d0a977dc86d9221b594ebd08ca06dc77900bdd7ea53abf43f161e68b50805e75)
 
 ## Features
 
 **Twitch**
 - Alerts for follows, subs, bits, raids, hype trains, watch streaks, mod anniversaries and more
 - Manage all your channel point rewards in one place. With Reward Flows they turn on or off depending on your OBS scene or game category
-- Channel point modules: Vote Kick, Lootchests and Collectibles
+- Channel point modules: Vote Kick, Lootchests, Collectibles and Daily Check-in, which lets your viewers build streaks and level up
 - Clip Queue: your viewers submit clips from Twitch, YouTube, TikTok and Instagram and you watch them together on stream
+- Stream Schedule: edit your Twitch schedule right in the app and bring it to your Discord as a post or as events
+- Ad Manager: start Twitch ads with one click and see how long you stay free of pre-roll ads, with an overlay and countdown for your viewers
+- Create and control polls and predictions on the dashboard or right in OBS
 - Chat commands, timers, giveaways and Play with Viewers
-- Subathon timer with goals
+- Subathon timer with goals and animations when time is added
 - Dashboard with freely arrangeable tiles and its own activity feed for all events
 
 **OBS**
 - Every overlay as a browser source, added to OBS in one click
 - Custom docks for OBS
-- My chat overlay with 3rd-party emotes and 7TV name paints, configurable right inside the app, with every feature of the [web version](https://vexi.world/chat-overlay-builder/)
+- My chat overlay with 3rd-party emotes, 7TV name paints and themes for every season, configurable right inside the app, with every feature of the [web version](https://vexi.world/chat-overlay-builder/)
 
 **Music**
 - Song requests via Spotify or YouTube Music, by command or channel points
@@ -107,7 +113,7 @@ An app for streamers that brings everything together in one place: alerts, song 
 
 **Discord**
 - Twitch chat in a Discord channel: your viewers can join the stream right from Discord, with sync in both directions
-- Discord announcements when the stream goes live and when new clips are created
+- Discord announcements when the stream goes live and when new clips are created. After the stream, the post can show the next stream you have planned
 - Stream alerts when new members join your Discord server
 - Discord giveaways: reacting to the giveaway post earns an extra ticket
 
